@@ -1,0 +1,6 @@
+id=thermal_unlock
+name=温度墙解除（110℃ 兜底）
+version=1.0
+versionCode=1
+author=finkkl
+description=解除 cpufreq 冷却设备的降频/停核，把 scaling_max_freq 顶回 cpuinfo_max；最热传感器超过 110℃ 时自动交还系统。删掉 disable 文件即恢复。
