@@ -10,7 +10,7 @@
 
 ## 安装
 
-1. 下载 [dist/thermal_unlock-v1.0.zip](dist/thermal_unlock-v1.0.zip)
+1. 下载 [thermal_unlock-v1.0.zip](https://github.com/XioRiHong/my-small-home/releases/download/v1.0/thermal_unlock-v1.0.zip)（或仓库里的 [dist/thermal_unlock-v1.0.zip](dist/thermal_unlock-v1.0.zip)）
 2. 用 Magisk / KernelSU / APatch 刷入（需要 root）
 3. 重启生效
 

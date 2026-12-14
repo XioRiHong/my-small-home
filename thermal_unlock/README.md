@@ -13,7 +13,7 @@ Magisk / KernelSU / APatch 模块，解除 cpufreq 冷却设备的降频/停核�
 
 ## 安装
 
-下载 `../dist/thermal_unlock-v1.0.zip`，在 Magisk / KernelSU / APatch 里本地安装，重启生效。
+下载 [thermal_unlock-v1.0.zip](https://github.com/XioRiHong/my-small-home/releases/download/v1.0/thermal_unlock-v1.0.zip)，在 Magisk / KernelSU / APatch 里本地安装，重启生效。
 
 ## 注意
 
